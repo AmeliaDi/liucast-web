@@ -1,0 +1,12 @@
+{
+  "name": "liucast-web",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Sitio promocional de LiuCast, servido con Bun.",
+  "scripts": {
+    "dev": "bun run serve.js",
+    "start": "bun run serve.js",
+    "test": "bun test"
+  }
+}
